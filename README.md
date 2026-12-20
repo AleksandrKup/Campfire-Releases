@@ -1,12 +1,12 @@
-# Campfire для Windows x64
+# Campfire
 
-Campfire — приложение для голосовых звонков, переписки, передачи файлов и демонстрации экрана.
+**[Скачать для Windows x64](https://github.com/AleksandrKup/Campfire/releases/latest/download/Campfire.exe)** · **[Скачать для Ubuntu 24.04 amd64](https://github.com/AleksandrKup/Campfire/releases/latest)**
 
-**[Скачать Campfire.exe](https://github.com/AleksandrKup/Campfire-Releases/releases/latest/download/Campfire.exe)** · [Все выпуски](https://github.com/AleksandrKup/Campfire-Releases/releases)
+Новые выпуски и исходный код доступны в [AleksandrKup/Campfire](https://github.com/AleksandrKup/Campfire).
 
-Для первого запуска поместите EXE в папку с правом записи. Если Campfire уже установлен, закройте его и замените файл программы в прежней папке. История и настройки хранятся рядом в `DataCampfire`.
+Этот репозиторий сохранён для обновления ранее установленных версий Windows. [Выпуск №58 (0.2.21)](https://github.com/AleksandrKup/Campfire-Releases/releases/tag/windows-58) переводит приложение на новый адрес. После установки повторите проверку, если уже вышла следующая версия. Папку `DataCampfire` переносить не нужно.
 
-Начиная с выпуска №1, откройте **Настройки → Приложение → Обновления → Проверить на GitHub**. В режиме «Интернет» проверка при запуске включена по умолчанию. Её можно отключить в этом же разделе. Campfire проверит подпись издателя и SHA-256 программы. Для установки потребуется подтвердить закрытие клиента.
+[Инструкция по установке](https://github.com/AleksandrKup/Campfire/blob/main/docs/user-guide.md#установка) · [Прежние выпуски](https://github.com/AleksandrKup/Campfire-Releases/releases)
 
 Открытый ключ издателя Ed25519
 
